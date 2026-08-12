@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIC Computer College — Learn. Install. Compile.</title>
+<meta name="description" content="LIC Computer College — practical computer training, certificate courses, and career-ready graduates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="site-header" id="top">
+  <div class="nav-wrap">
+    <a href="#top" class="brand">
+      <span class="brand-mark">LIC</span>
+      <span class="brand-name">Computer&nbsp;College</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">About</a>
+      <a href="#requirements">Requirements</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#people">Faculty</a>
+      <a href="#faq">Q&amp;A</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">// lic_college --welcome</p>
+      <h1>Learn the machine.<br>Install the skill.<br><span class="accent-text">Compile</span> your career.</h1>
+      <p class="hero-sub">LIC Computer College trains students in practical, job-ready computing — from first boot to first job offer. Small classes, real machines, instructors who've shipped real work.</p>
+      <div class="hero-actions">
+        <a href="#requirements" class="btn btn-primary">Check Requirements</a>
+        <a href="#contact" class="btn btn-ghost">Book a Visit</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,200+</strong><span>Graduates</span></div>
+        <div><strong>9</strong><span>Certificate tracks</span></div>
+        <div><strong>87%</strong><span>Placed within 6 months</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">lic_college.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="out">future_graduate</p>
+          <p><span class="prompt">$</span> ls courses/</p>
+          <p class="out" id="courseList"></p>
+          <p><span class="prompt">$</span> <span id="typedLine"></span><span class="cursor">▌</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="eyebrow">// about</p>
+    <div class="split">
+      <div>
+        <h2>Built to get you employed, not just enrolled</h2>
+        <p>LIC Computer College was founded to close the gap between classroom theory and the skills employers actually ask for. Every course is taught on real hardware, in small groups, by instructors who still work in the field they teach.</p>
+        <p>We keep our programs short, structured, and outcome-focused — office productivity, hardware &amp; networking, programming, and graphic design — so a student can walk in with no experience and walk out with a certificate and a portfolio.</p>
+      </div>
+      <div class="about-cards">
+        <div class="mini-card">
+          <h3>Mission</h3>
+          <p>Equip every student with practical computer skills that translate directly into employment or self-employment.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Vision</h3>
+          <p>To be the region's most trusted name in hands-on, affordable computer education.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Approach</h3>
+          <p>Small cohorts, one machine per student, and instructors who grade your work like an employer would.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REQUIREMENTS ===== -->
+<section class="section section-alt" id="requirements">
+  <div class="section-inner">
+    <p class="eyebrow">// requirements</p>
+    <h2>What you need to enroll</h2>
+    <p class="section-lead">Admission is open to anyone ready to commit to a full term. Here's what to bring on registration day.</p>
+    <div class="req-grid">
+      <div class="req-card">
+        <span class="req-icon">01</span>
+        <h3>Academic background</h3>
+        <p>Minimum of Junior High / O-Level certificate (or equivalent). Beginner courses require no prior computer experience.</p>
+      </div>
+      <div class="req-card">
+        <span class="req-icon">02</span>
+        <h3>Age</h3>
+        <p>Applicants must be at least 15 years old. There is no upper age limit — we regularly train adult career-changers.</p>
+      </div>
+      <div class="req-card">
+        <span class="req-icon">03</span>
+        <h3>Documents</h3>
+        <p>Two passport photographs, a copy of your ID or birth certificate, and your most recent school report or certificate.</p>
+      </div>
+      <div class="req-card">
+        <span class="req-icon">04</span>
+        <h3>Registration fee</h3>
+        <p>A non-refundable registration fee secures your seat, payable at the administration office or via bank transfer.</p>
+      </div>
+      <div class="req-card">
+        <span class="req-icon">05</span>
+        <h3>Commitment</h3>
+        <p>Attendance of at least 80% of scheduled classes is required to sit for the final certificate exam.</p>
+      </div>
+      <div class="req-card">
+        <span class="req-icon">06</span>
+        <h3>Basic literacy</h3>
+        <p>Comfortable reading and writing in English, as course materials and exams are conducted in English.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section" id="gallery">
+  <div class="section-inner">
+    <p class="eyebrow">// gallery</p>
+    <h2>Graduation day</h2>
+    <p class="section-lead">Moments from our recent convocation ceremonies. Click any photo to view it larger.</p>
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Replace each .gallery-item's background style with a real photo:
+           style="background-image:url('photos/your-photo.jpg')" -->
+      <figure class="gallery-item span-2" data-caption="2025 Cohort — Convocation Day" style="--g1:#17B8A6; --g2:#0F3A38;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+      <figure class="gallery-item" data-caption="Top graduate receiving her certificate" style="--g1:#E8A93A; --g2:#7A5416;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+      <figure class="gallery-item" data-caption="Networking & Hardware track graduates" style="--g1:#3E6BD6; --g2:#132449;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+      <figure class="gallery-item" data-caption="Faculty with the graduating class" style="--g1:#B85C9E; --g2:#3F1A38;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+      <figure class="gallery-item span-2" data-caption="Programming track — group photo" style="--g1:#17B8A6; --g2:#123B3B;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+      <figure class="gallery-item" data-caption="Guest speaker addressing graduates" style="--g1:#E8A93A; --g2:#5C3F12;">
+        <span class="gallery-cap">🎓</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACULTY / HEADMASTER ===== -->
+<section class="section section-alt" id="people">
+  <div class="section-inner">
+    <p class="eyebrow">// leadership &amp; faculty</p>
+    <h2>Who's teaching you</h2>
+
+    <div class="head-card">
+      <div class="head-avatar">HM</div>
+      <div>
+        <span class="head-tag">Headmaster</span>
+        <h3>Mr. Samuel Owusu-Boateng PaPa</h3>
+        <p>With over 15 years in IT education and administration, Mr. Owusu-Boateng leads LIC Computer College's academic direction and industry partnerships. He holds a Master's in Information Technology and personally reviews every graduating class's portfolio before certification.</p>
+      </div>
+    </div>
+
+    <div class="teacher-grid">
+      <div class="teacher-card">
+        <div class="teacher-avatar" style="--g1:#17B8A6;--g2:#0F3A38;">AK</div>
+        <h4>Ama Konadu</h4>
+        <span class="teacher-role">Programming &amp; Web Development</span>
+        <p>Full-stack developer turned instructor, focused on getting beginners writing real code in week one.</p>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-avatar" style="--g1:#3E6BD6;--g2:#132449;">DA</div>
+        <h4>David Asante</h4>
+        <span class="teacher-role">Hardware &amp; Networking</span>
+        <p>Certified network technician who runs the college's lab and hands-on repair workshops.</p>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-avatar" style="--g1:#E8A93A;--g2:#5C3F12;">RB</div>
+        <h4>Rita Boadi</h4>
+        <span class="teacher-role">Office Applications</span>
+        <p>Trains every incoming cohort on productivity software, typing, and workplace-ready document skills.</p>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-avatar" style="--g1:#B85C9E;--g2:#3F1A38;">KO</div>
+        <h4>Kwame Ofori</h4>
+        <span class="teacher-role">Graphic Design</span>
+        <p>Working designer who teaches the design suite through live client-style briefs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" id="faq">
+  <div class="section-inner">
+    <p class="eyebrow">// questions &amp; answers</p>
+    <h2>Frequently asked</h2>
+    <div class="accordion" id="accordion">
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>How long are the courses?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>Most certificate courses run 3–6 months, depending on the track. Evening and weekend classes are available for working students.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Do I need my own laptop?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>No. Every student is assigned a machine in our lab for the duration of the course. You're welcome to bring your own if you prefer.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Is there a payment plan?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>Yes. Tuition can be split into termly installments. Speak with the administration office to arrange a schedule that fits you.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>What certificate do I receive?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>Graduates receive an LIC Computer College certificate for their track, along with a transcript of modules completed and final grades.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Do you help with job placement?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>Our career desk shares openings from partner employers and reviews CVs and portfolios before graduation. Placement isn't guaranteed, but it's actively supported.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Can I switch tracks after enrolling?</span><span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel"><p>You can switch within the first two weeks of a term, subject to space in the new class. Talk to your instructor or the administration office.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section-alt" id="contact">
+  <div class="section-inner">
+    <p class="eyebrow">// contact</p>
+    <div class="contact-grid">
+      <div>
+        <h2>Come see the lab for yourself</h2>
+        <p class="section-lead">Have a question about a course, requirements, or fees? Reach out — the administration office replies within one business day.</p>
+        <ul class="contact-list">
+          <li><strong>Address</strong><span>LIC Computer College, Main Campus Koforidua, Ghana</span></li>
+          <li><strong>Phone</strong><span>+233 261313868</span></li>
+          <li><strong>Email</strong><span>info@liccomputercollege.edu.gh</span></li>
+          <li><strong>Office hours</strong><span>Mon–Fri, 8:00am – 5:00pm</span></li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label for="course">Course of interest</label>
+          <select id="course" name="course">
+            <option>Programming &amp; Web Development</option>
+            <option>Hardware &amp; Networking</option>
+            <option>Office Applications</option>
+            <option>Graphic Design</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="brand footer-brand">
+      <span class="brand-mark">LIC</span>
+      <span class="brand-name">Computer&nbsp;College</span>
+    </div>
+    <p>&copy; <span id="year"></span> LIC Computer College. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="#about">About</a>
+      <a href="#requirements">Requirements</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#people">Faculty</a>
+      <a href="#faq">Q&amp;A</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <div class="lightbox-panel" id="lightboxPanel">
+    <div class="lightbox-image" id="lightboxImage"></div>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
